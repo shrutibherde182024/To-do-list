@@ -1,0 +1,238 @@
+:root{
+    /*color theme*/
+    --primary-color: #d5d1fb;
+    --secondary-color: #dae7fe;
+    --heading-color: #ffffff;
+    --text-color:hsl(0, 0%, 0%);
+    --box-shadow: 0 7px 10px 0 rgba(24, 2, 28, 0.207);
+    --bg-color: rgba(255, 242, 128, 0.738);
+   
+    --text-shadow:2px 3px 3px rgba(59, 51, 51, 0.30);
+
+   
+    --scrollbar-thumb-color: #ccc;
+
+    --font--family:"sega"
+    /*font*/
+    --font-family: 'verdana','tahoma','segoa UI';
+    --heading-font-size: 36px;
+    --font-size: 16px;
+    /*other*/
+    --border-radius:9px;
+
+}
+body{
+    
+    background: linear-gradient(55deg,var(--primary-color), var(--secondary-color));
+    font-family: var(--font--family);
+    height: 100vh;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container{
+    display: flex;
+    flex-direction: column;
+    align-items:center;
+    position: relative;
+    height: 70vh;
+    width: 290px;
+    padding: 40px;
+    border-radius:30px;
+    box-shadow: var(--box-shadow);
+    background-color: var(--bg-color);
+    background-image: url(images/sky_img.jpg );
+    background-size: cover;
+    z-index: 10px;
+}
+#heading{
+    position: absolute;
+    top: 20px;
+    left: 50px;
+    color: var(--heading-color);
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: var(--font-size);
+    font-weight: 100;
+    text-shadow:2px 3px 2px rgba(59, 51, 51, 0.20);
+    
+}
+
+.input-field{
+    position: absolute;
+    top: 130px;
+    width: 80%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: var(--border-radius);
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 5px;
+    box-shadow: 0 0 2px rgba(255, 255, 255, 0.667);
+   
+    
+}
+#header{
+    position: absolute;
+    top: 60px;
+    left: 50px;
+    font-family: var(--font--family);
+    color: rgb(255, 255, 255);
+    font-size: 16px;
+    text-shadow: var(--text-shadow);
+}
+.task-list{
+
+
+ display: flex;
+    flex-direction: column;
+    align-items: baseline;
+    justify-content: baseline;
+    overflow-y: auto;
+    position:absolute;
+    top:170px ;
+    list-style: none;
+    width: 317px;
+
+    
+    max-height: 320px;
+    margin: 20px 0 0;
+    margin-left: 60px;
+    margin-right: 80px;
+   
+    scrollbar-color: transparent #ccc;
+    scrollbar-width: thin;
+}
+.task-list::-webkit-scrollbar{
+    width: 8px;
+}
+.task-list::-webkit-scrollbar-thumb{
+    background-color: var(--scrollbar-thumb-colors);
+}
+.theme-btns{
+    position: fixed;
+    margin: 20px 0 0 ;
+    margin-left: 60px;
+    margin-right: 80px;
+    top: 560px;
+    width: 407px;
+    display:flex ;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-evenly;
+    overflow-y: auto;
+   
+    
+
+}
+.input-field input[type="text"]{
+ width: 100%;
+height: 35px;
+padding: 10;
+font-size: 13px;
+margin-left: 20px;
+border: none;
+background: none;
+border-radius: 2px;
+}
+.input-field button{
+
+    background: none;
+    border: none;
+    font-size: var(--font-size);
+    cursor: pointer;
+    opacity: 0.5;
+    
+}
+.input-field button:hover{
+    opacity: 0.9;
+}
+.task-list li {
+    width: 100%;
+    height: 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgba(255, 255, 255, 0.5);
+    border: none;
+    outline: 1px solid transparent;
+    transition: outline 0.9s ease, background-color 0.9 ease;
+    box-shadow: 0 0 2px rgba(255, 255, 255, 0.667);
+    position: relative;
+    margin-top: 10px;
+    border-radius: var(--border-radius);
+
+   
+    
+}
+.task-list li:hover{
+    background-color: rgba(255, 255, 255,0.3);
+    outline: 1px solid rgb(255, 255, 255);
+}
+.task-list li input[type="checkbox"]{
+    margin-left: 13px;
+    cursor: pointer;
+    accent-color:rgb(246, 164, 164) ;
+    
+}
+.task-list li span {
+    padding: 10px;
+  
+    font-size: var(--font-size);
+    color: var(--text-color);
+}
+.task-list li button {
+    font-size: var(--font-size);
+    border: none;
+    background: none;
+    width: 40px;
+    padding: 10px;
+    opacity: 0.7;
+   
+}
+.task-list li button:hover{
+    opacity: 1;
+}
+.themes{
+    
+   padding: 10px;
+    border-radius: var(--border-radius);
+    display: flex;
+    flex-direction: row;
+    justify-content:space-evenly ;
+
+    background-color: rgba(255, 255, 255, 0.5);
+    height: 35px;
+    width: 67%;
+    border: 1px solid rgba(255, 255, 255, 0.693);
+    box-shadow: 0 0 2px rgba(255, 255, 255, 0.667);
+    
+}
+.themes span{
+    margin-right: 10px;
+    color: rgb(37, 37, 37);
+    text-shadow: 02px 2px 2px rgb(255, 255, 255);
+
+
+}
+.themes button{
+  background-color: rgba(255, 255, 255, 0.9);
+  border-radius: var(--border-radius);
+  border: 1px solid rgb(255, 255, 255);
+    
+}
+.task-list li .edit-input[type="text"]{
+    width: 70%;
+    margin: 0;
+    background-color:rgba(255, 255, 255, 0.3) ;
+    border: none;
+   
+    font-size: 15px;
+    color: var(--text-color);
+
+}
+.task-list li .task-info{
+    display: flex;
+    flex-direction: row;
+
+}
